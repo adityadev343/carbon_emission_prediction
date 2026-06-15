@@ -1,4 +1,4 @@
-# Carbon Emission Prediction
+# Carbon Dioxide Emission Prediction
 
 This project focuses on the analysis of country-specific data and the development of machine learning models to predict CO₂ emissions based on a wide range of environmental, economic, demographic, and climatic parameters.
 
